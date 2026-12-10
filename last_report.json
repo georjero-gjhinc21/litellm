@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:08:37.525326+00:00",
+  "generated_at": "2026-12-10T18:40:35.835269+00:00",
   "candidates": [
     "beam-free",
     "big-pickle",
@@ -10,6 +10,7 @@
     "exo-free",
     "fledge-alpha-free",
     "flint-40b-free",
+    "flint-v1.1-free",
     "glm-4.7-free",
     "glm-5-free",
     "glm-5.3-flash-free",
@@ -78,6 +79,7 @@
     "exo-free",
     "fledge-alpha-free",
     "flint-40b-free",
+    "flint-v1.1-free",
     "glm-4.7-free",
     "glm-5-free",
     "glm-5.3-flash-free",
